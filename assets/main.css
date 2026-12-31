@@ -253,3 +253,6 @@ main p,main li,main span,.footer a,.foot-grid li{overflow-wrap:anywhere}
 .resbox .res p{font-size:.95rem;line-height:1.55;margin:0}
 .resbox .resnote{font-size:.9rem;opacity:.85}
 @media(max-width:768px){.resbox .resgrid{grid-template-columns:1fr}}
+
+/* call label contrast */
+.pagehead a.btn:not(.ghost):not(.maroon),.hero-cta a.btn:not(.ghost):not(.maroon){color:#12291E}
